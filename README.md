@@ -1,7 +1,7 @@
-# Kelas X.6 ETERELSIX — Website Kelas
+# Website Kelas X.6 ETERELSIX 
 
 Website resmi **Kelas X.6 ETERELSIX** (ETERNITY OBELIX SIX) SMA Negeri Lahat.  
-Dibuat oleh **Dennis Naufal Orlando** sebagai portal informasi kelas yang mencakup pengurus kelas, jadwal piket, dan jadwal pelajaran.
+Dibuat pada juli 2023 sebagai portal informasi kelas yang mencakup pengurus kelas, jadwal piket, dan jadwal pelajaran.
 
 ## Daftar Fitur
 
@@ -69,10 +69,6 @@ Informasi alamat sekolah dan tautan Instagram kelas: [@eterelsix.smanpala](https
 ├── smanpala.jpg           # Background piket
 └── README.md              # Dokumentasi
 ```
-
-## Cara Menggunakan
-
-Cukup buka `index.html` di browser. Tidak diperlukan server karena website ini murni statis.
 
 ## Pengembang
 
